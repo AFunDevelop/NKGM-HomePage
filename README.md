@@ -1,1 +1,1 @@
-# homepage
+nkgmのNotion APIからデータを読み取ってきて、react,next.jsを活用して作るWebページ
