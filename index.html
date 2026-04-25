@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NKGM Social Post Mock</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="post-card" aria-label="Instagram風投稿">
+        <header class="post-header">
+          <div class="avatar" aria-hidden="true">N</div>
+          <div class="author">
+            <p class="author-name">nkgm_official</p>
+            <p class="author-meta">Tokyo, Japan</p>
+          </div>
+          <button class="icon-btn" aria-label="メニュー">•••</button>
+        </header>
+
+        <div class="post-image" role="img" aria-label="ネオン調の抽象ビジュアル"></div>
+
+        <div class="post-actions">
+          <button class="icon-btn action" id="likeBtn" aria-label="いいね">♡</button>
+          <button class="icon-btn action" aria-label="コメント">💬</button>
+          <button class="icon-btn action" aria-label="シェア">✈</button>
+          <button class="icon-btn action save" aria-label="保存">🔖</button>
+        </div>
+
+        <p class="likes"><span id="likesCount">2,148</span>件の「いいね！」</p>
+        <p class="caption">
+          <strong>nkgm_official</strong>
+          クリエイティブの最新ショット。色彩と光で世界観を表現。
+          <a href="#">#design</a>
+          <a href="#">#visual</a>
+          <a href="#">#nkgm</a>
+        </p>
+        <p class="time">2時間前</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
